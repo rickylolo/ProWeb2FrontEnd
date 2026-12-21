@@ -5,9 +5,6 @@ import SignUp from './pages/Register'
 import Home from './pages/Home'
 import Dashboard from './pages/Dashboard/Dashboard'
 import Checkout from './pages/Checkout/Checkout'
-import Reviews from './pages/Reviews'
-import Lists from './pages/Lists'
-import Product from './pages/Product'
 import DashboardP from './pages/Dashboard/Products'
 
 function App() {
